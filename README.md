@@ -1,5 +1,7 @@
 # Alexander Nevsky
 
+**AI Builder & Designer · Dubai, UAE**
+
 <p align="center">
   <img src="assets/terminal-intro.svg" width="100%" alt="Animated terminal introduction for Alexander Nevsky" />
 </p>
