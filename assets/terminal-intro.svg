@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" role="img" aria-labelledby="title desc">
   <title id="title">Alexander Nevsky — animated terminal profile</title>
-  <desc id="desc">A terminal animation introducing Alexander Nevsky as an AI Product Designer and Builder in Dubai.</desc>
+  <desc id="desc">A terminal animation introducing Alexander Nevsky as an AI Builder and Designer in Dubai.</desc>
   <style>
     .frame { fill:#0d1117; stroke:#30363d; }
     .topbar { fill:#161b22; }
@@ -49,7 +49,7 @@
   </g>
   <g opacity="0">
     <set attributeName="opacity" to="1" begin="1.28s" fill="freeze"/>
-    <text x="52" y="188" class="t fg">AI Product Designer &amp; Builder</text>
+    <text x="52" y="188" class="t fg">AI Builder &amp; Designer</text>
   </g>
 
   <g opacity="0">
